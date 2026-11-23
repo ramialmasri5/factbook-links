@@ -421,6 +421,28 @@
       },
       "archive_complete": true,
       "updated_at": "2026-11-19T10:30:38+02:00"
+    },
+    "DpUoshI0o2A": {
+      "slug": "crew-dragon-demo-2-63-days-in-space-nasa-s-his-dpuosh",
+      "deeplink_url": "https://ramialmasri5.github.io/factbook-links/crew-dragon-demo-2-63-days-in-space-nasa-s-his-dpuosh/",
+      "facebook": {
+        "Rami Almasri": {
+          "status": "PASS",
+          "post_id": "348821181946949_1593297462822711",
+          "permalink": "https://www.facebook.com/1520068403478951/posts/1593297462822711",
+          "link_verified": true,
+          "published_at": "2026-11-23T10:30:26+02:00"
+        },
+        "Rami Almasri Plus": {
+          "status": "PASS",
+          "post_id": "241386205941452_1611535104331104",
+          "permalink": "https://www.facebook.com/1537177545100194/posts/1611535104331104",
+          "link_verified": true,
+          "published_at": "2026-11-23T10:30:37+02:00"
+        }
+      },
+      "archive_complete": true,
+      "updated_at": "2026-11-23T10:30:37+02:00"
     }
   },
   "runs": [
@@ -617,6 +639,17 @@
       "slot": "morning",
       "video_id": "fXmiKTUobkU",
       "deeplink": "https://ramialmasri5.github.io/factbook-links/artemis-i-nasa-s-25-day-journey-around-the-moo-fxmikt/",
+      "result": {
+        "Rami Almasri": "PASS",
+        "Rami Almasri Plus": "PASS"
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "at": "2026-11-23T10:30:37+02:00",
+      "slot": "morning",
+      "video_id": "DpUoshI0o2A",
+      "deeplink": "https://ramialmasri5.github.io/factbook-links/crew-dragon-demo-2-63-days-in-space-nasa-s-his-dpuosh/",
       "result": {
         "Rami Almasri": "PASS",
         "Rami Almasri Plus": "PASS"
