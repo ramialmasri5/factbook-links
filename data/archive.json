@@ -1,5 +1,5 @@
 {
-  "count": 20,
+  "count": 21,
   "videos": [
     {
       "video_id": "jyhvZ3bOKhM",
@@ -180,6 +180,15 @@
       "description_ar": "كرو دراغون ديمو-2: 63 يومًا في الفضاء | مهمة ناسا التاريخية لعام 2020. شاهد الفيديو كاملًا على YouTube.",
       "published_at": "2026-11-22T18:30:05Z",
       "duration": "PT9M21S"
+    },
+    {
+      "video_id": "vz8qe6apV4g",
+      "slug": "mars-perseverance-the-7-minute-landing-ingenui-vz8qe6",
+      "title": "Mars Perseverance: The 7-Minute Landing & Ingenuity's First Flight | Fact Book",
+      "title_ar": "Mars Perseverance: هبوط الـ 7 دقائق وأول رحلة لـ Ingenuity | كتاب الحقائق",
+      "description_ar": "Mars Perseverance: هبوط الـ 7 دقائق وأول رحلة لـ Ingenuity | كتاب الحقائق. شاهد الفيديو كاملًا على YouTube.",
+      "published_at": "2026-11-26T18:30:31Z",
+      "duration": "PT10M27S"
     }
   ]
 }
