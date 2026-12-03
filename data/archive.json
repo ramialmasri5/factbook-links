@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 22,
   "videos": [
     {
       "video_id": "jyhvZ3bOKhM",
@@ -189,6 +189,15 @@
       "description_ar": "Mars Perseverance: هبوط الـ 7 دقائق وأول رحلة لـ Ingenuity | كتاب الحقائق. شاهد الفيديو كاملًا على YouTube.",
       "published_at": "2026-11-26T18:30:31Z",
       "duration": "PT10M27S"
+    },
+    {
+      "video_id": "fjkvkGQ90VE",
+      "slug": "osiris-rex-the-asteroid-sample-that-came-home-fjkvkg",
+      "title": "OSIRIS-REx: The Asteroid Sample That Came Home After 7 Years | Fact Book",
+      "title_ar": "OSIRIS-REx: عينة الكويكب التي عادت إلى الوطن بعد 7 سنوات | كتاب الحقائق",
+      "description_ar": "OSIRIS-REx: عينة الكويكب التي عادت إلى الوطن بعد 7 سنوات | كتاب الحقائق. شاهد الفيديو كاملًا على YouTube.",
+      "published_at": "2026-12-03T18:30:14Z",
+      "duration": "PT10M41S"
     }
   ]
 }
