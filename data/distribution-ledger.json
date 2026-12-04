@@ -465,6 +465,28 @@
       },
       "archive_complete": true,
       "updated_at": "2026-11-27T20:30:36+02:00"
+    },
+    "fjkvkGQ90VE": {
+      "slug": "osiris-rex-the-asteroid-sample-that-came-home-fjkvkg",
+      "deeplink_url": "https://ramialmasri5.github.io/factbook-links/osiris-rex-the-asteroid-sample-that-came-home-fjkvkg/",
+      "facebook": {
+        "Rami Almasri": {
+          "status": "PASS",
+          "post_id": "348821181946949_1606018204883970",
+          "permalink": "https://www.facebook.com/1520068403478951/posts/1606018204883970",
+          "link_verified": true,
+          "published_at": "2026-12-04T10:30:28+02:00"
+        },
+        "Rami Almasri Plus": {
+          "status": "PASS",
+          "post_id": "241386205941452_1624629039688377",
+          "permalink": "https://www.facebook.com/1537177545100194/posts/1624629039688377",
+          "link_verified": true,
+          "published_at": "2026-12-04T10:30:36+02:00"
+        }
+      },
+      "archive_complete": true,
+      "updated_at": "2026-12-04T10:30:36+02:00"
     }
   },
   "runs": [
@@ -683,6 +705,17 @@
       "slot": "evening",
       "video_id": "vz8qe6apV4g",
       "deeplink": "https://ramialmasri5.github.io/factbook-links/mars-perseverance-the-7-minute-landing-ingenui-vz8qe6/",
+      "result": {
+        "Rami Almasri": "PASS",
+        "Rami Almasri Plus": "PASS"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "at": "2026-12-04T10:30:36+02:00",
+      "slot": "morning",
+      "video_id": "fjkvkGQ90VE",
+      "deeplink": "https://ramialmasri5.github.io/factbook-links/osiris-rex-the-asteroid-sample-that-came-home-fjkvkg/",
       "result": {
         "Rami Almasri": "PASS",
         "Rami Almasri Plus": "PASS"
